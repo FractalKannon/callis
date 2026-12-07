@@ -1,0 +1,10 @@
+{
+	"id": "callis",
+	"name": "Callis",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.0",
+	"description": "Interactive 3D Shell View and zero-overlap Flat Map View organizing dense Obsidian tags and MOCs across 14 linked topic cells with non-destructive summary export.",
+	"author": "Sean Patrick Casey (FractalKannon)",
+	"authorUrl": "https://github.com/FractalKannon",
+	"isDesktopOnly": false
+}
